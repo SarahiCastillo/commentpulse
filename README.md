@@ -1,36 +1,149 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CommentPulse 📊
 
-## Getting Started
+An AI-powered YouTube comment sentiment analyzer that provides comprehensive insights into audience reactions and engagement.
 
-First, run the development server:
+![CommentPulse Demo](https://via.placeholder.com/800x400/6366f1/ffffff?text=Add+Screenshot+Here)
 
+## 🌟 Features
+
+- **Sentiment Analysis**: Analyze overall sentiment (positive, negative, neutral, or mixed) with detailed percentage breakdowns
+- **AI-Powered Insights**: Leverages Google Gemini AI to understand comment context and nuance
+- **Key Themes Extraction**: Automatically identifies main topics and discussions from comments
+- **Top Comments Highlighting**: Surfaces the most insightful and representative comments with explanations
+- **Controversy Detection**: Identifies videos with divided audience opinions
+- **Clean, Modern UI**: Responsive design built with Tailwind CSS
+
+## 🚀 Live Demo
+
+[View Live Demo]
+
+## 🛠️ Tech Stack
+
+- **Frontend**: Next.js 15, React, TypeScript, Tailwind CSS
+- **Backend**: Next.js API Routes
+- **APIs**: 
+  - YouTube Data API v3 (comment fetching)
+  - Google Gemini AI (sentiment analysis)
+- **Deployment**: Vercel
+
+## 📋 Prerequisites
+
+Before running this project, you need:
+
+1. **Node.js** (v18 or higher)
+2. **YouTube Data API Key**
+   - Go to [Google Cloud Console](https://console.cloud.google.com/)
+   - Create a project and enable YouTube Data API v3
+   - Create credentials (API Key)
+3. **Google Gemini API Key**
+   - Go to [Google AI Studio](https://aistudio.google.com/app/apikey)
+   - Create an API key (free tier available)
+
+## 🔧 Installation
+
+1. **Clone the repository**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/YOUR_USERNAME/commentpulse.git
+cd commentpulse
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Install dependencies**
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Set up environment variables**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create a `.env.local` file in the root directory:
 
-## Learn More
+```env
+YOUTUBE_API_KEY=your_youtube_api_key_here
+GEMINI_API_KEY=your_gemini_api_key_here
+```
 
-To learn more about Next.js, take a look at the following resources:
+4. **Run the development server**
+```bash
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📖 Usage
 
-## Deploy on Vercel
+1. Copy any YouTube video URL (e.g., `https://www.youtube.com/watch?v=VIDEO_ID`)
+2. Paste it into the input field
+3. Click "Analyze"
+4. Wait 10-30 seconds for the AI to process comments
+5. View comprehensive sentiment analysis, key themes, and top comments
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🏗️ Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+commentpulse/
+├── src/
+│   ├── app/
+│   │   ├── api/
+│   │   │   └── analyze/
+│   │   │       └── route.ts      # API endpoint for analysis
+│   │   ├── globals.css           # Global styles
+│   │   ├── layout.tsx            # Root layout
+│   │   └── page.tsx              # Main UI component
+│   ├── lib/
+│   │   ├── youtube.ts            # YouTube API integration
+│   │   └── ai-analyzer.ts        # AI analysis logic
+│   └── types/
+│       └── index.ts              # TypeScript type definitions
+├── .env.local                    # Environment variables (not committed)
+├── package.json
+└── README.md
+```
+
+## 🎨 Screenshots
+
+### Main Interface
+*Add screenshot of the input interface*
+
+### Analysis Results
+*Add screenshot showing sentiment analysis, themes, and top comments*
+
+## 🔮 Future Enhancements
+
+- [ ] Add charts and visualizations (pie charts, bar graphs)
+- [ ] Video comparison feature (compare two videos side-by-side)
+- [ ] Export analysis as PDF
+- [ ] Comment timeline analysis
+- [ ] Word cloud visualization
+- [ ] Save and share analysis results
+- [ ] Support for multiple languages
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to:
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👨‍💻 Author
+
+**Your Name**
+- Portfolio: [your-portfolio.com](https://your-portfolio.com)
+- GitHub: [@yourusername](https://github.com/yourusername)
+- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)
+
+## 🙏 Acknowledgments
+
+- YouTube Data API for comment data
+- Google Gemini AI for sentiment analysis
+- Next.js team for the amazing framework
+- Vercel for hosting
+
+---
+
+⭐ If you found this project helpful, please consider giving it a star!
