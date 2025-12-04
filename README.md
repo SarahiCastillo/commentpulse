@@ -2,7 +2,7 @@
 
 An AI-powered YouTube comment sentiment analyzer that provides comprehensive insights into audience reactions and engagement.
 
-![CommentPulse Demo](https://via.placeholder.com/800x400/6366f1/ffffff?text=Add+Screenshot+Here)
+![CommentPulse Demo](https://commentpulse.vercel.app)
 
 ## 🌟 Features
 
@@ -15,7 +15,7 @@ An AI-powered YouTube comment sentiment analyzer that provides comprehensive ins
 
 ## 🚀 Live Demo
 
-[View Live Demo]
+[View Live Demo](https://commentpulse.vercel.app)
 
 ## 🛠️ Tech Stack
 
